@@ -4,7 +4,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage":"https://pujithapuji2701-dot.github.io/hello-world-vite-app/",
+  "homepage":"https://pujithapuji2701-dot.github.io/Hello-World2/",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
